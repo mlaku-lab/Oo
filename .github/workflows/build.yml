@@ -1,8 +1,11 @@
 .github/workflows/build.yml
 
 
+
 name: Build Android APK
-on: [workflow_dispatch]
+
+on:
+  workflow_dispatch:
 
 jobs:
   build:
@@ -35,6 +38,4 @@ jobs:
         with:
           name: OT0-Android-Diagnostic-APK
           path: project/app/build/outputs/apk/debug/*.apk
-
-
-
+          if-no-files-found: error
