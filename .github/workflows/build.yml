@@ -1,3 +1,10 @@
-name: Test
+name: Test Workflow
+
 'on': push
-jobs: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test GitHub
+        run: echo "GitHub Actions berhasil"
